@@ -31,11 +31,24 @@
     .home:hover { background: #222228; border-color: #888; }
     footer { padding: 24px 20px 30px; color: #71717a; text-align: center; font-size: 12px; }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; } }
-  </style>
+      body { background: black; color: white; font-family: Arial, sans-serif; }
+    button, .button, .btn, .home, .social-link, .nav-links a, .topbar nav a {
+      display: inline-block;
+      background: black;
+      color: white;
+      border: 1px solid white;
+      border-radius: 0;
+      padding: 10px;
+      text-decoration: none;
+      cursor: pointer;
+      transition: none;
+    }
+    button:hover, .button:hover, .btn:hover, .home:hover, .social-link:hover, .nav-links a:hover, .topbar nav a:hover { background: gray; color: white; transform: none; }
+</style>
 </head>
 <body>
   <header>
-    <a class="brand" href="https://creations.theegget.com/" aria-label="Theegget Creations home">
+    <a class="brand" href="https://creations.theegget.net/" aria-label="Theegget Creations home">
       <span class="monogram" aria-hidden="true">TC</span>
       <span class="brand-name">Theegget Creations</span>
     </a>
@@ -56,9 +69,9 @@
         <span class="arrow" aria-hidden="true">↗</span>
       </a>
     </section>
-    <a class="home" href="https://creations.theegget.com/"><span aria-hidden="true">←</span> Back to Creations</a>
+    <a class="home" href="https://creations.theegget.net/"><span aria-hidden="true">←</span> Back to Creations</a>
   </main>
-  <footer>© <span id="year"></span> Theegget Creations</footer>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <footer>© 2026 Theegget Creations</footer>
+  
 </body>
 </html>
